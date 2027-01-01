@@ -4,6 +4,8 @@ A client-side web app that turns raw company filing records into a one-minute bu
 
 The company, its directors, loans, share capital and every figure are **fictional**. They are sample data for the FileSure take-home assignment (filesure.in).
 
+**Live demo:** https://tarangini-intelligence.vercel.app
+
 ## Features
 
 - **Overview**: four KPI tiles (revenue, profit, margin, detected issues) that follow the selected financial year, a revenue and profit chart, a deterministic company story, a company timeline and a data-quality summary.
